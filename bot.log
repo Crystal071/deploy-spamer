@@ -1,0 +1,870 @@
+[2026-01-30 02:01:40,783] INFO telethon.crypto.aes: libssl detected, it will be used for encryption
+[2026-01-30 02:01:40,911] INFO root: Bot started...
+[2026-01-30 02:01:41,269] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getMe "HTTP/1.1 200 OK"
+[2026-01-30 02:01:41,352] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/deleteWebhook "HTTP/1.1 200 OK"
+[2026-01-30 02:01:41,354] INFO apscheduler.scheduler: Scheduler started
+[2026-01-30 02:01:41,354] INFO telegram.ext.Application: Application started
+[2026-01-30 02:01:48,190] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:01:50,813] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:01:52,585] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:01:53,084] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:02:00,899] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:02:10,992] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:02:21,090] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:02:31,180] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:02:41,267] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:02:51,358] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:02:56,634] INFO telethon.crypto.aes: libssl detected, it will be used for encryption
+[2026-01-30 02:02:56,761] INFO root: Bot started...
+[2026-01-30 02:02:57,094] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getMe "HTTP/1.1 200 OK"
+[2026-01-30 02:02:57,175] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/deleteWebhook "HTTP/1.1 200 OK"
+[2026-01-30 02:02:57,176] INFO apscheduler.scheduler: Scheduler started
+[2026-01-30 02:02:57,176] INFO telegram.ext.Application: Application started
+[2026-01-30 02:02:59,932] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:03:10,049] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:03:20,147] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:03:30,240] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:03:40,332] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:03:50,424] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:04:00,520] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:04:10,607] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:04:20,692] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:04:30,777] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:04:40,860] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:04:51,512] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:05:01,593] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:05:11,681] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:05:21,776] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:05:31,861] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:05:41,948] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:05:52,034] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:06:02,133] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:06:12,230] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:06:22,311] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:06:32,393] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:06:42,483] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:06:52,566] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:07:02,648] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:07:12,731] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:07:22,832] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:07:32,932] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:07:43,038] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:07:53,137] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:08:03,232] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:08:13,318] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:08:23,420] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:08:33,514] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:08:43,625] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:08:53,707] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:09:03,788] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:09:13,880] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:09:23,967] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:09:34,049] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:09:44,130] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:09:54,218] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:10:04,305] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:10:14,387] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:10:24,475] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:10:34,569] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:10:44,654] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:10:54,736] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:11:04,817] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:11:14,904] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:11:25,003] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:11:35,085] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:11:45,166] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:11:55,255] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:12:05,339] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:12:15,427] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:12:25,515] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:12:35,611] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:12:45,705] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:12:55,807] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:13:05,998] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:13:17,023] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:13:22,420] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:13:32,541] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:13:38,086] INFO telethon.crypto.aes: libssl detected, it will be used for encryption
+[2026-01-30 02:13:38,235] INFO root: Bot started...
+[2026-01-30 02:13:38,568] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getMe "HTTP/1.1 200 OK"
+[2026-01-30 02:13:38,648] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/deleteWebhook "HTTP/1.1 200 OK"
+[2026-01-30 02:13:38,649] INFO apscheduler.scheduler: Scheduler started
+[2026-01-30 02:13:38,649] INFO telegram.ext.Application: Application started
+[2026-01-30 02:13:43,730] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:13:44,271] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:13:46,370] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:13:46,582] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/editMessageText "HTTP/1.1 200 OK"
+[2026-01-30 02:13:48,446] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:13:48,656] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/editMessageText "HTTP/1.1 200 OK"
+[2026-01-30 02:13:58,543] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:14:04,371] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:14:05,161] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getFile "HTTP/1.1 200 OK"
+[2026-01-30 02:14:05,318] INFO httpx: HTTP Request: GET https://api.telegram.org/file/bot8563601756%3AAAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/documents/file_49.session "HTTP/1.1 200 OK"
+[2026-01-30 02:14:05,388] INFO utils.telegram: Creating TelegramClient without proxy for session /Users/marat/spamer latest — копия/sessions/212765892_telethon.session
+[2026-01-30 02:14:05,389] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:05,390] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:06,723] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:06,724] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:06,960] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:14:07,234] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getFile "HTTP/1.1 200 OK"
+[2026-01-30 02:14:07,383] INFO httpx: HTTP Request: GET https://api.telegram.org/file/bot8563601756%3AAAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/documents/file_50.session "HTTP/1.1 200 OK"
+[2026-01-30 02:14:07,453] INFO utils.telegram: Creating TelegramClient without proxy for session /Users/marat/spamer latest — копия/sessions/212766045_telethon.session
+[2026-01-30 02:14:07,454] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:07,455] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:08,784] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:08,785] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:09,014] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:14:09,487] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getFile "HTTP/1.1 200 OK"
+[2026-01-30 02:14:09,657] INFO httpx: HTTP Request: GET https://api.telegram.org/file/bot8563601756%3AAAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/documents/file_51.session "HTTP/1.1 200 OK"
+[2026-01-30 02:14:09,658] INFO utils.telegram: Creating TelegramClient without proxy for session /Users/marat/spamer latest — копия/sessions/212766186_telethon.session
+[2026-01-30 02:14:09,659] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:09,659] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:11,419] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:11,421] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:11,641] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:14:12,879] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:14:13,113] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/editMessageText "HTTP/1.1 200 OK"
+[2026-01-30 02:14:14,496] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:14:14,717] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/editMessageText "HTTP/1.1 200 OK"
+[2026-01-30 02:14:16,241] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:14:16,462] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/editMessageText "HTTP/1.1 200 OK"
+[2026-01-30 02:14:18,064] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:14:18,273] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/editMessageText "HTTP/1.1 200 OK"
+[2026-01-30 02:14:28,150] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:14:30,797] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:14:31,284] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/editMessageText "HTTP/1.1 200 OK"
+[2026-01-30 02:14:33,176] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:14:33,393] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:14:35,457] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:14:35,666] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:14:36,966] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:14:37,182] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:14:39,366] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:14:39,369] INFO campaign: Starting campaign cmp_1769721279 for user 8468876363 | chats=9 | type=single_cycle
+[2026-01-30 02:14:39,577] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/editMessageText "HTTP/1.1 200 OK"
+[2026-01-30 02:14:39,578] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766045_telethon.session
+[2026-01-30 02:14:39,582] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:39,584] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:41,122] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:14:41,126] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:41,126] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:41,127] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212765892_telethon.session
+[2026-01-30 02:14:41,128] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:41,128] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:47,303] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:14:47,308] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:47,313] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:47,315] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766186_telethon.session
+[2026-01-30 02:14:47,318] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:47,319] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:48,910] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:14:48,910] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:48,911] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:48,911] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766045_telethon.session
+[2026-01-30 02:14:48,912] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:48,913] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:49,457] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:14:50,647] ERROR campaign: Failed to resolve target
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 75, in send_message_to_chat
+    target = await client.get_entity(alias)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "melitopol2024b" as username
+[2026-01-30 02:14:51,659] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:51,660] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:51,662] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212765892_telethon.session
+[2026-01-30 02:14:51,663] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:51,665] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:54,419] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:54,422] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:54,424] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766045_telethon.session
+[2026-01-30 02:14:54,425] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:54,426] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:56,192] ERROR campaign: Failed to resolve target
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 75, in send_message_to_chat
+    target = await client.get_entity(alias)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "phuket2nd" as username
+[2026-01-30 02:14:57,194] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:57,195] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:57,196] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212765892_telethon.session
+[2026-01-30 02:14:57,197] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:57,198] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:58,763] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:14:58,764] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:58,764] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:58,765] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766186_telethon.session
+[2026-01-30 02:14:58,765] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:14:58,766] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:14:59,540] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:15:00,564] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:15:00,565] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:00,565] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:00,566] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766045_telethon.session
+[2026-01-30 02:15:00,567] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:00,568] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:02,080] ERROR campaign: Failed to resolve target
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 75, in send_message_to_chat
+    target = await client.get_entity(alias)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "pmr_com" as username
+[2026-01-30 02:15:03,083] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:03,084] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:03,086] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212765892_telethon.session
+[2026-01-30 02:15:03,087] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:03,088] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:04,591] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:15:04,592] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:04,592] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:04,593] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766186_telethon.session
+[2026-01-30 02:15:04,593] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:04,594] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:06,148] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:15:06,150] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:06,151] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:06,151] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766045_telethon.session
+[2026-01-30 02:15:06,152] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:06,153] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:07,956] ERROR campaign: Failed to resolve target
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 75, in send_message_to_chat
+    target = await client.get_entity(alias)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "zarafshon_baraxolkaa" as username
+[2026-01-30 02:15:08,959] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:08,959] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:08,961] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212765892_telethon.session
+[2026-01-30 02:15:08,962] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:08,965] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:09,632] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:15:10,719] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:15:10,720] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:10,720] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:10,721] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766186_telethon.session
+[2026-01-30 02:15:10,722] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:10,722] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:13,170] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:15:13,171] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:13,172] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:13,172] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766045_telethon.session
+[2026-01-30 02:15:13,173] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:13,173] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:15,004] ERROR campaign: Failed to resolve target
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 75, in send_message_to_chat
+    target = await client.get_entity(alias)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "melitopol_reklama" as username
+[2026-01-30 02:15:16,006] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:16,007] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:16,012] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212765892_telethon.session
+[2026-01-30 02:15:16,016] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:16,018] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:17,842] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:15:17,844] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:17,847] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:17,849] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766186_telethon.session
+[2026-01-30 02:15:17,851] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:17,853] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:19,368] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:15:19,369] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:19,369] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:19,370] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766045_telethon.session
+[2026-01-30 02:15:19,370] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:19,371] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:19,723] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:15:20,873] ERROR campaign: Failed to resolve target
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 75, in send_message_to_chat
+    target = await client.get_entity(alias)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "pattaya2nd" as username
+[2026-01-30 02:15:21,876] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:21,877] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:21,879] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212765892_telethon.session
+[2026-01-30 02:15:21,879] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:21,880] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:23,404] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:15:23,406] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:23,406] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:23,408] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766186_telethon.session
+[2026-01-30 02:15:23,408] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:23,409] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:24,929] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:15:24,930] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:24,930] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:24,931] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766045_telethon.session
+[2026-01-30 02:15:24,931] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:24,932] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:26,566] ERROR campaign: Failed to resolve target
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 75, in send_message_to_chat
+    target = await client.get_entity(alias)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "baraholka_mltt" as username
+[2026-01-30 02:15:27,569] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:27,570] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:27,571] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212765892_telethon.session
+[2026-01-30 02:15:27,572] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:27,573] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:29,121] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:15:29,122] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:29,123] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:29,124] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766186_telethon.session
+[2026-01-30 02:15:29,124] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:29,125] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:29,806] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:15:30,627] ERROR campaign: Failed to send message
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 144, in send_message_to_chat
+    await client.send_message(target, message_text)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/messages.py", line 926, in send_message
+    result = await self(request)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.ChatWriteForbiddenError: You can't write in this chat (caused by SendMessageRequest)
+[2026-01-30 02:15:30,628] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:30,628] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:30,629] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766045_telethon.session
+[2026-01-30 02:15:30,630] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:30,630] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:32,240] ERROR campaign: Failed to resolve target
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 75, in send_message_to_chat
+    target = await client.get_entity(alias)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "baraholka_avito_batumi" as username
+[2026-01-30 02:15:33,242] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:33,243] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:33,244] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212765892_telethon.session
+[2026-01-30 02:15:33,245] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:33,246] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:34,758] ERROR campaign: Failed to resolve target
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 75, in send_message_to_chat
+    target = await client.get_entity(alias)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "baraholka_avito_batumi" as username
+[2026-01-30 02:15:35,763] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:35,766] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:35,768] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766186_telethon.session
+[2026-01-30 02:15:35,769] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:35,770] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:37,627] ERROR campaign: Failed to resolve target
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 75, in send_message_to_chat
+    target = await client.get_entity(alias)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "baraholka_avito_batumi" as username
+[2026-01-30 02:15:38,636] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:15:38,636] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:15:39,124] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:15:39,887] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:15:49,983] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:16:00,065] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:16:10,151] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:16:20,533] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:16:30,626] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:16:40,716] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:16:50,812] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:17:00,913] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:17:11,003] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:17:21,173] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:17:31,267] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:17:41,354] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:17:51,448] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:18:01,537] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:18:11,638] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:18:21,731] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:18:31,817] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:18:41,914] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:18:52,001] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:19:02,120] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:19:12,223] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:19:22,318] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:19:32,408] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:19:42,493] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:19:52,576] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:20:02,662] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:20:12,754] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:20:22,845] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:20:32,940] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:20:43,026] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:20:53,109] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:21:03,494] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:21:13,576] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:21:23,665] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:21:33,773] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:21:43,855] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:21:53,937] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:22:04,025] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:22:08,318] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:22:08,901] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/editMessageText "HTTP/1.1 200 OK"
+[2026-01-30 02:22:09,959] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:22:10,165] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/editMessageText "HTTP/1.1 200 OK"
+[2026-01-30 02:22:11,179] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:22:11,418] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/editMessageText "HTTP/1.1 200 OK"
+[2026-01-30 02:22:13,502] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:22:13,738] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/editMessageText "HTTP/1.1 200 OK"
+[2026-01-30 02:22:15,545] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:22:15,813] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:22:17,418] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:22:17,644] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:22:18,363] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:22:18,589] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:22:19,650] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:22:19,651] INFO campaign: Starting campaign cmp_1769721739 for user 8468876363 | chats=1 | type=single_cycle
+[2026-01-30 02:22:19,900] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/editMessageText "HTTP/1.1 200 OK"
+[2026-01-30 02:22:19,902] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766045_telethon.session
+[2026-01-30 02:22:19,904] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:22:19,905] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:22:22,003] ERROR campaign: Failed to resolve target
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 75, in send_message_to_chat
+    target = await client.get_entity(alias)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "tademmadopt" as username
+[2026-01-30 02:22:23,008] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:22:23,009] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:22:23,011] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212765892_telethon.session
+[2026-01-30 02:22:23,012] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:22:23,013] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:22:24,518] ERROR campaign: Failed to resolve target
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 75, in send_message_to_chat
+    target = await client.get_entity(alias)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "tademmadopt" as username
+[2026-01-30 02:22:25,520] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:22:25,521] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:22:25,522] INFO utils.telegram: Creating TelegramClient without proxy for session sessions/212766186_telethon.session
+[2026-01-30 02:22:25,522] INFO telethon.network.mtprotosender: Connecting to 149.154.175.53:443/TcpFull...
+[2026-01-30 02:22:25,523] INFO telethon.network.mtprotosender: Connection to 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:22:27,303] ERROR campaign: Failed to resolve target
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 562, in _get_entity_from_string
+    result = await self(
+             ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 30, in __call__
+    return await self._call(self._sender, request, ordered=ordered)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 92, in _call
+    result = await future
+             ^^^^^^^^^^^^
+telethon.errors.rpcerrorlist.UsernameNotOccupiedError: The username is not in use by anyone else yet (caused by ResolveUsernameRequest)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/marat/spamer latest — копия/campaign.py", line 75, in send_message_to_chat
+    target = await client.get_entity(alias)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/telethon/client/users.py", line 565, in _get_entity_from_string
+    raise ValueError('No user has "{}" as username'
+ValueError: No user has "tademmadopt" as username
+[2026-01-30 02:22:28,305] INFO telethon.network.mtprotosender: Disconnecting from 149.154.175.53:443/TcpFull...
+[2026-01-30 02:22:28,307] INFO telethon.network.mtprotosender: Disconnection from 149.154.175.53:443/TcpFull complete!
+[2026-01-30 02:22:28,826] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/sendMessage "HTTP/1.1 200 OK"
+[2026-01-30 02:22:29,736] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:22:40,117] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:22:50,201] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:23:00,290] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:23:10,390] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:23:20,492] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:23:30,590] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:23:40,686] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:23:50,770] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:24:00,857] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:24:10,949] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:24:21,624] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:24:31,717] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:24:41,804] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:24:51,885] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:25:01,969] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:25:12,059] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:25:22,153] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:25:32,244] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:25:42,328] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:25:52,450] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
+[2026-01-30 02:26:02,606] INFO httpx: HTTP Request: POST https://api.telegram.org/bot8563601756:AAFwVhKkX7N3-iOrpKA5ryQGXc13ro3GJwk/getUpdates "HTTP/1.1 200 OK"
